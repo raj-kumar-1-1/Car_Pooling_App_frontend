@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://car-pooling-app.onrender.com/", // backend port
+  baseURL: "https://car-pooling-app.onrender.com/api", // backend port
 });
 
 API.interceptors.request.use(req => {
