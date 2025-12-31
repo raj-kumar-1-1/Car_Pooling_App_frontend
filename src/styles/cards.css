@@ -1,0 +1,34 @@
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card-header {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.card-meta {
+  font-size: 14px;
+  color: #555;
+}
+
+.card-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.status {
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+.status.ACCEPTED { color: #16a34a; }
+.status.PENDING { color: #ca8a04; }
+.status.REJECTED { color: #dc2626; }

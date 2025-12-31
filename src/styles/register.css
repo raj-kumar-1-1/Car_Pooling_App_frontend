@@ -1,0 +1,51 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0c1a26, #abb0bf);
+  font-family: Arial, sans-serif;
+}
+
+.register-card {
+  background: #ffffff;
+  padding: 30px;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.register-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.register-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.register-input:focus {
+  outline: none;
+  border-color: #185a9d;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  background: #185a9d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.register-btn:hover {
+  background: #144b84;
+}
